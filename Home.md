@@ -4,7 +4,7 @@
 
 This project is supposed to be used in the internal Yandex services. Anyway, you can use it for your own purposes and contribute in it.
 
-Yandex.Bookmarks will be included in the Yandex.Go group in the next year if it shows itself as a successful and useful project.
+Yandex.Bookmarks is going to be included in the Yandex.Go group in the next year if it shows itself as a successful and useful project.
 
 ## Description
 
